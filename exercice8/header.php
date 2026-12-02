@@ -8,8 +8,10 @@
 <body>
     <header>
         <nav>
-            <li><a href="index.php">Accueil</a></li>
-            <li><a href="apropos.php">A propos</a></li>
-            <li><a href="contact.php">Contact</a></li>
+            <ul>
+                <li><a href="index.php">Accueil</a></li>
+                <li><a href="apropos.php">A propos</a></li>
+                <li><a href="contact.php">Contact</a></li>
+            </ul>
         </nav>
     </header>
